@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-ui="studio">
+
+<head>
+  <script>
+    (function () {
+      try {
+        document.documentElement.setAttribute("data-theme", "light");
+        var uiKey = "headers-ui";
+        var uiStored = localStorage.getItem(uiKey);
+        var ui =
+          uiStored === "studio" || uiStored === "industrial" || uiStored === "aurora"
+            ? uiStored
+            : "studio";
+        document.documentElement.setAttribute("data-ui", ui);
+        localStorage.removeItem("headers-theme");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+        document.documentElement.setAttribute("data-ui", "studio");
+      }
+    })();
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="theme-color" content="#f4f7fc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Headers Software Solutions</title>
+  <meta name="description"
+    content="Contact Headers Software Solutions for industrial software, ERP integration, IoT traceability, and automation projects in Chennai." />
+  <link rel="icon" href="icon.png" type="image/png" />
+  <link rel="icon" href="assets/logo-icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="theme-alt.css" />
+</head>
+
+<body>
+
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <nav class="nav-links nav-mobile-panel" aria-hidden="true">
+    <div class="nav-mobile-header">
+      <span class="nav-mobile-title font-head">Menu</span>
+      <button type="button" class="nav-close-btn" aria-label="Close menu"><span></span><span></span></button>
+    </div>
+    <div class="nav-mobile-links">
+      <div class="nav-mobile-ui-style">
+        <div class="ui-style-picker">
+          <span class="ui-style-picker-label">Style</span>
+          <div class="ui-style-options">
+            <button type="button" class="ui-style-btn is-active" data-ui="studio">Studio</button>
+            <button type="button" class="ui-style-btn" data-ui="industrial">Industrial</button>
+            <button type="button" class="ui-style-btn" data-ui="aurora">Aurora</button>
+          </div>
+        </div>
+      </div>
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#portfolio">Work</a>
+      <a href="contact.html" class="btn-magenta nav-contact-btn">Contact Us</a>
+    </div>
+  </nav>
+
+  <header class="site-header" role="banner">
+    <div class="container-main nav-inner">
+      <a href="index.html" class="logo-link" title="Headers Software Solutions">
+        <img src="assets/logo-light.png" alt="Headers Software Solutions" class="logo-img" width="220" height="46" />
+      </a>
+      <nav class="nav-links nav-desktop" aria-label="Desktop navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#portfolio">Work</a>
+        <a href="contact.html" class="btn-magenta">Contact Us</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="ui-style-picker is-compact">
+          <div class="ui-style-options">
+            <button type="button" class="ui-style-btn is-active" data-ui="studio">Studio</button>
+            <button type="button" class="ui-style-btn" data-ui="industrial">Industrial</button>
+            <button type="button" class="ui-style-btn" data-ui="aurora">Aurora</button>
+          </div>
+        </div>
+        <button type="button" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top:var(--nav-height);min-height:100vh">
+    <section class="contact-hero">
+      <div class="contact-hero-bg"></div>
+      <div class="container-main" style="position:relative;z-index:1">
+        <a href="index.html" class="contact-back">← Back to Home</a>
+        <div class="contact-layout">
+          <div>
+            <div class="section-label">Contact Us</div>
+            <h1 class="section-title font-head section-header-left" style="max-width:none">
+              Let's Build Your <span class="gradient-text">Next Solution</span>
+            </h1>
+            <p class="section-desc" style="text-align:left;margin:0 0 2rem">
+              Reach out for custom software, ERP integration, industrial IoT, traceability systems, or
+              hardware-software automation projects.
+            </p>
+            <div class="contact-info">
+              <a href="mailto:headerssoftware@gmail.com">
+                <span class="contact-info-icon">✉</span>
+                headerssoftware@gmail.com
+              </a>
+              <a href="tel:+919840497248">
+                <span class="contact-info-icon">☎</span>
+                +91 98404 97248
+              </a>
+              <a href="tel:+918778146056">
+                <span class="contact-info-icon">☎</span>
+                +91 87781 46056
+              </a>
+              <div style="display:flex;align-items:flex-start;gap:1rem;color:var(--text-muted)">
+                <span class="contact-info-icon">📍</span>
+                <span>No 396, 2nd Floor, TVS Avenue 35th Street, Anna Nagar West Extn, Chennai - 600101</span>
+              </div>
+            </div>
+            <p style="margin-top:2rem;font-size:0.88rem;color:var(--text-muted)">www.headerssoftware.com</p>
+          </div>
+
+          <div class="card-surface contact-form-card">
+            <div class="contact-form-header">
+              <img src="assets/logo-icon.png" alt="Headers Software icon" width="48" height="48" />
+              <div>
+                <h2 class="font-head" style="font-size:1.1rem">Headers Software Solutions Pvt Ltd</h2>
+                <p style="font-size:0.85rem;color:var(--text-muted)">Bridging the gap between code and industrial excellence.</p>
+              </div>
+            </div>
+            <form action="mailto:headerssoftware@gmail.com" method="post" enctype="text/plain">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required class="form-input" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required class="form-input" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" class="form-input" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required class="form-input"></textarea>
+              </div>
+              <button type="submit" class="btn-primary" style="width:100%">Send Message</button>
+            </form>
+            <p class="form-note">
+              Or message us on
+              <a href="https://wa.me/919840497248" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-bottom" style="border:none;padding:0">
+        <p>&copy; <span id="year"></span> Headers Software Solutions Pvt Ltd. All rights reserved.</p>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

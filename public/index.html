@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-ui="studio">
+
+<head>
+  <script>
+    (function () {
+      try {
+        document.documentElement.setAttribute("data-theme", "light");
+        var uiKey = "headers-ui";
+        var uiStored = localStorage.getItem(uiKey);
+        var ui =
+          uiStored === "studio" || uiStored === "industrial" || uiStored === "aurora"
+            ? uiStored
+            : "studio";
+        document.documentElement.setAttribute("data-ui", ui);
+        localStorage.removeItem("headers-theme");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+        document.documentElement.setAttribute("data-ui", "studio");
+      }
+    })();
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Headers Software Solutions | Industrial Software &amp; Automation Chennai</title>
+  <meta name="description"
+    content="Headers Software Solutions — Chennai-based consultancy for custom software, ERP integration, industrial IoT, traceability, and shop-floor automation for global manufacturing." />
+  <meta name="keywords"
+    content="Headers Software Solutions, industrial software Chennai, ERP integration, traceability, shop floor automation, barcode solutions" />
+  <meta name="author" content="Headers Software Solutions Pvt Ltd" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.headerssoftware.com/" />
+  <meta name="theme-color" content="#f4f7fc" />
+
+  <link rel="icon" href="icon.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="assets/logo-icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.headerssoftware.com/" />
+  <meta property="og:title" content="Headers Software Solutions" />
+  <meta property="og:description"
+    content="Bridging the gap between code and industrial excellence. Custom software, ERP, IoT &amp; traceability." />
+  <meta property="og:image" content="https://www.headerssoftware.com/assets/logo.png" />
+  <meta property="og:site_name" content="Headers Software Solutions" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="theme-alt.css" />
+</head>
+
+<body>
+
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <nav class="nav-links nav-mobile-panel" aria-label="Main navigation" aria-hidden="true">
+    <div class="nav-mobile-header">
+      <span class="nav-mobile-title font-head">Menu</span>
+      <button type="button" class="nav-close-btn" aria-label="Close menu"><span></span><span></span></button>
+    </div>
+    <div class="nav-mobile-links">
+      <div class="nav-mobile-ui-style">
+        <div class="ui-style-picker">
+          <span class="ui-style-picker-label">Style</span>
+          <div class="ui-style-options">
+            <button type="button" class="ui-style-btn is-active" data-ui="studio">Studio</button>
+            <button type="button" class="ui-style-btn" data-ui="industrial">Industrial</button>
+            <button type="button" class="ui-style-btn" data-ui="aurora">Aurora</button>
+          </div>
+        </div>
+      </div>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#technologies">Technology</a>
+      <a href="#portfolio">Work</a>
+      <a href="#industries">Industries</a>
+      <a href="#clients">Clients</a>
+      <a href="contact.html" class="btn-magenta nav-contact-btn">Contact Us</a>
+    </div>
+  </nav>
+
+  <header class="site-header" role="banner" aria-label="Headers Software Solutions">
+    <div class="container-main nav-inner">
+      <a href="index.html" class="logo-link" title="Headers Software Solutions">
+        <img src="assets/logo-light.png" alt="Headers Software Solutions" class="logo-img" width="220" height="46" />
+      </a>
+      <nav class="nav-links nav-desktop" aria-label="Desktop navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#technologies">Technology</a>
+        <a href="#portfolio">Work</a>
+        <a href="#industries">Industries</a>
+        <a href="#clients">Clients</a>
+        <a href="contact.html" class="btn-magenta">Contact Us</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="ui-style-picker is-compact">
+          <div class="ui-style-options">
+            <button type="button" class="ui-style-btn is-active" data-ui="studio">Studio</button>
+            <button type="button" class="ui-style-btn" data-ui="industrial">Industrial</button>
+            <button type="button" class="ui-style-btn" data-ui="aurora">Aurora</button>
+          </div>
+        </div>
+        <button type="button" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-grid"></div>
+
+      <div class="container-main hero-content">
+        <div class="hero-grid-layout">
+
+          <div class="hero-slides-wrap">
+            <article class="hero-slide is-active" data-slide="0">
+              <h1 class="hero-title font-head">
+                <span class="line-muted">Bridging Code &amp;</span>
+                <span class="line-accent gradient-text">Industrial Excellence</span>
+                <span class="line-muted">Custom <span class="highlight">Software &amp; ERP</span></span>
+              </h1>
+              <p class="hero-desc">Based in Chennai, we deliver tailored application development for Windows, macOS, and
+                web platforms — with seamless ERP connectivity and technology-driven transformation for global
+                industries.</p>
+              <div class="hero-actions">
+                <a href="#services" class="btn-primary">Explore Services</a>
+                <a href="contact.html" class="btn-ghost">Get a Quote →</a>
+              </div>
+              <div class="tech-pills">
+                <span class="tech-pill">.NET</span><span class="tech-pill">React</span><span class="tech-pill">ERP</span><span class="tech-pill">Android</span><span class="tech-pill">IoT</span>
+              </div>
+            </article>
+
+            <article class="hero-slide" data-slide="1">
+              <h1 class="hero-title font-head">
+                <span class="line-muted">Enterprise</span>
+                <span class="line-accent gradient-text">Mobile Applications</span>
+                <span class="line-muted">With <span class="highlight">ERP Connectivity</span></span>
+              </h1>
+              <p class="hero-desc">High-performance Android and iOS applications built for shop-floor operators,
+                supervisors, and field teams — with real-time dashboards and quality approvals.</p>
+              <div class="hero-actions">
+                <a href="#portfolio" class="btn-primary">Our Projects</a>
+                <a href="contact.html" class="btn-ghost">Start Your App →</a>
+              </div>
+              <div class="tech-pills">
+                <span class="tech-pill">Android</span><span class="tech-pill">Kotlin</span><span class="tech-pill">Flutter</span><span class="tech-pill">React Native</span>
+              </div>
+            </article>
+
+            <article class="hero-slide" data-slide="2">
+              <h1 class="hero-title font-head">
+                <span class="line-muted">Industrial IoT &amp;</span>
+                <span class="line-accent gradient-text">Traceability Systems</span>
+                <span class="highlight">Real-Time Monitoring</span>
+              </h1>
+              <p class="hero-desc">Transform manual, error-prone shop-floor processes into intelligent automated
+                workflows — traceability from raw materials to final dispatch with live production monitoring.</p>
+              <div class="hero-actions">
+                <a href="#services" class="btn-primary">See Solutions</a>
+                <a href="contact.html" class="btn-ghost">Talk to Experts →</a>
+              </div>
+              <div class="tech-pills">
+                <span class="tech-pill">IoT</span><span class="tech-pill">Barcode</span><span class="tech-pill">RF Terminals</span><span class="tech-pill">AI</span><span class="tech-pill">Automation</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-surface hero-panel hero-panels">
+            <div class="hero-panel-item is-active" data-panel="0">
+              <div class="hero-panel-header"><span class="live-dot"></span> ERP Integration — Live</div>
+              <div class="metric-row">
+                <div class="metric-row-header"><span>Sync Status</span><span class="online">Online</span></div>
+                <div class="metric-bar"><div class="metric-fill" style="width:99%"></div></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-row-header"><span>Data Accuracy</span><span>100%</span></div>
+                <div class="metric-bar"><div class="metric-fill magenta" style="width:100%"></div></div>
+              </div>
+            </div>
+            <div class="hero-panel-item" data-panel="1">
+              <div class="hero-panel-header"><span class="live-dot"></span> Shop Floor Workflow</div>
+              <div class="hero-log"><time>09:14</time> Batch traceability logged ✓</div>
+              <div class="hero-log"><time>09:15</time> Quality approval synced</div>
+              <div class="hero-log"><time>09:16</time> Production schedule updated</div>
+            </div>
+            <div class="hero-panel-item" data-panel="2">
+              <div class="hero-panel-header"><span class="live-dot"></span> Production Monitor — Live</div>
+              <div class="metric-row">
+                <div class="metric-row-header"><span>Traceability</span><span>96%</span></div>
+                <div class="metric-bar"><div class="metric-fill" style="width:96%"></div></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-row-header"><span>Automation</span><span>88%</span></div>
+                <div class="metric-bar"><div class="metric-fill magenta" style="width:88%"></div></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-row-header"><span>Error Reduction</span><span>74%</span></div>
+                <div class="metric-bar"><div class="metric-fill" style="width:74%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-controls">
+        <button type="button" class="carousel-btn prev" aria-label="Previous slide">←</button>
+        <div class="carousel-dots">
+          <button type="button" class="carousel-dot is-active" aria-label="Slide 1"></button>
+          <button type="button" class="carousel-dot" aria-label="Slide 2"></button>
+          <button type="button" class="carousel-dot" aria-label="Slide 3"></button>
+        </div>
+        <button type="button" class="carousel-btn next" aria-label="Next slide">→</button>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-alt">
+      <div class="container-main">
+        <div class="about-grid">
+          <div class="card-surface about-card about-stats-card">
+            <h3 class="about-card-title font-head">Bridging the Gap</h3>
+            <p class="about-card-sub">Between code and industrial excellence — Headers Software Solutions</p>
+            <div class="stat-grid">
+              <div class="stat-item" data-target="10" data-suffix="+"><div class="stat-num gradient-text">0+</div><div class="stat-label">Developers &amp; Engineers</div></div>
+              <div class="stat-item" data-target="50" data-suffix="+"><div class="stat-num gradient-text">0+</div><div class="stat-label">Projects Delivered</div></div>
+              <div class="stat-item" data-target="15" data-suffix="+"><div class="stat-num gradient-text">0+</div><div class="stat-label">Global Clients</div></div>
+              <div class="stat-item is-featured" data-target="100" data-suffix="%"><div class="stat-num gradient-text">0%</div><div class="stat-label">Accuracy Focus</div></div>
+            </div>
+          </div>
+          <div class="about-text">
+            <div class="section-header section-header-left">
+              <div class="section-label">About Our Consultancy</div>
+              <h2 class="section-title font-head">Specialized <span class="gradient-text">Industrial Software</span> Consultancy</h2>
+            </div>
+            <h3 class="about-subheading font-head">Who We Are</h3>
+            <p>Based in Chennai, we are a specialized consultancy delivering software development and industrial automation solutions. We focus on innovation, process optimization, and technology-driven transformation for global industries.</p>
+            <h3 class="about-subheading font-head">Our Vision</h3>
+            <p>We are independently driven, utilizing the latest technologies in AI, Industrial Automation, and ERP integration. Our team is dedicated to building products that are <strong style="color:var(--text)">independent, robust, and scalable</strong>.</p>
+            <div class="hardware-synergy-block">
+              <h3 class="about-subheading font-head">Complete Automation Solutions</h3>
+              <p>We provide a curated range of high-performance hardware integrated with our custom software stacks:</p>
+              <ul class="hardware-synergy-list">
+                <li><strong>Industrial Hardware:</strong> Barcode Printers, Scanners, and Handheld RF Terminals.</li>
+                <li><strong>Integrated Systems:</strong> Auto Weighing &amp; Printing, Vehicle Monitoring, and Quality Tracking.</li>
+                <li><strong>Consumables:</strong> Premium Barcode Labels and Ribbons for harsh industrial environments.</li>
+              </ul>
+            </div>
+            <div class="highlight-list">
+              <div class="highlight-item"><div class="highlight-icon">⚡</div><div><strong>AI &amp; Automation</strong><p>Integrating intelligent automation and ERP into every layer of your operations</p></div></div>
+              <div class="highlight-item"><div class="highlight-icon">✓</div><div><strong>100% Accuracy Focus</strong><p>Performance at scale with rigorous quality and timely delivery</p></div></div>
+              <div class="highlight-item"><div class="highlight-icon">⚙</div><div><strong>Hardware &amp; Software Synergy</strong><p>We provide a curated range of high-performance hardware integrated with our custom software stacks:</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section section-dark">
+      <div class="container-main">
+        <div class="section-header">
+          <div class="section-label">What We Build</div>
+          <h2 class="section-title font-head">Our <span class="gradient-text">Core Expertise</span></h2>
+          <p class="section-desc">End-to-end software and industrial automation solutions crafted with precision and scalability.</p>
+        </div>
+        <div class="services-grid">
+          <a href="#portfolio" class="card-surface service-card" data-index="01"><div class="service-icon-wrap">💻</div><h3>Custom Software</h3><p>Tailored application development for Windows, macOS, and Web platforms.</p><div class="service-tags"><span class="service-tag">.NET</span><span class="service-tag">React</span><span class="service-tag">Web</span></div><span class="service-link">Learn More →</span></a>
+          <a href="#portfolio" class="card-surface service-card" data-index="02"><div class="service-icon-wrap">📱</div><h3>Mobile Apps</h3><p>Enterprise Android and iOS applications with seamless ERP connectivity.</p><div class="service-tags"><span class="service-tag">Android</span><span class="service-tag">iOS</span><span class="service-tag">Flutter</span></div><span class="service-link">Learn More →</span></a>
+          <a href="#portfolio" class="card-surface service-card" data-index="03"><div class="service-icon-wrap">🔗</div><h3>Industrial IoT</h3><p>Traceability, automation, and real-time production monitoring systems.</p><div class="service-tags"><span class="service-tag">IoT</span><span class="service-tag">GPS</span><span class="service-tag">Live Monitor</span></div><span class="service-link">Learn More →</span></a>
+          <a href="#portfolio" class="card-surface service-card" data-index="04"><div class="service-icon-wrap">▦</div><h3>Barcode &amp; Traceability</h3><p>Barcode without PC, direct printer logic, premium labels and ribbons for harsh industrial environments.</p><div class="service-tags"><span class="service-tag">Scanners</span><span class="service-tag">Printers</span><span class="service-tag">RF</span></div><span class="service-link">Learn More →</span></a>
+          <a href="#portfolio" class="card-surface service-card" data-index="05"><div class="service-icon-wrap">⚖</div><h3>Auto Weighing &amp; Printing</h3><p>Integrated with weighing scales to eliminate shortage and wrong supply — improving dispatch accuracy.</p><div class="service-tags"><span class="service-tag">Scales</span><span class="service-tag">ERP</span><span class="service-tag">Dispatch</span></div><span class="service-link">Learn More →</span></a>
+          <a href="#portfolio" class="card-surface service-card" data-index="06"><div class="service-icon-wrap">📦</div><h3>Right Part Right Location</h3><p>Warehouse management with ERP integration and image display for 100% inventory accuracy and location tracking.</p><div class="service-tags"><span class="service-tag">WMS</span><span class="service-tag">ERP</span><span class="service-tag">Inventory</span></div><span class="service-link">Learn More →</span></a>
+          <a href="#portfolio" class="card-surface service-card" data-index="07"><div class="service-icon-wrap">🚚</div><h3>Vehicle Monitoring</h3><p>Supply chain visibility with IoT and GPS tracking for fleet and logistics operations.</p><div class="service-tags"><span class="service-tag">GPS</span><span class="service-tag">IoT</span><span class="service-tag">Fleet</span></div><span class="service-link">Learn More →</span></a>
+          <a href="contact.html" class="card-surface service-card" data-index="08"><div class="service-icon-wrap">🎧</div><h3>Implementation &amp; Support</h3><p>Dedicated support and implementation team with strong industrial domain knowledge across manufacturing sectors.</p><div class="service-tags"><span class="service-tag">Support</span><span class="service-tag">Training</span><span class="service-tag">Deploy</span></div><span class="service-link">Contact Us →</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section id="technologies" class="section section-alt">
+      <div class="container-main">
+        <div class="section-header">
+          <div class="section-label">Our Stack</div>
+          <h2 class="section-title font-head">Technologies We <span class="gradient-text">Master</span></h2>
+          <p class="section-desc">Modern stacks for web, mobile, industrial automation, and enterprise integration.</p>
+        </div>
+        <div class="tech-tabs">
+          <button type="button" class="tab-btn is-active" data-tab="frontend">Front-End</button>
+          <button type="button" class="tab-btn" data-tab="backend">Back-End</button>
+          <button type="button" class="tab-btn" data-tab="mobile">Mobile</button>
+          <button type="button" class="tab-btn" data-tab="industrial">Industrial</button>
+          <button type="button" class="tab-btn" data-tab="database">Databases</button>
+        </div>
+        <div class="tech-panels-static">
+          <div class="tech-panel is-active" id="tab-frontend"><div class="tech-pills-grid"><span class="tech-pill-item">React</span><span class="tech-pill-item">Angular</span><span class="tech-pill-item">JavaScript</span><span class="tech-pill-item">TypeScript</span><span class="tech-pill-item">HTML5 / CSS3</span></div></div>
+          <div class="tech-panel" id="tab-backend"><div class="tech-pills-grid"><span class="tech-pill-item">.NET Core</span><span class="tech-pill-item">Node.js</span><span class="tech-pill-item">Python</span><span class="tech-pill-item">Java</span></div></div>
+          <div class="tech-panel" id="tab-mobile"><div class="tech-pills-grid"><span class="tech-pill-item">Android</span><span class="tech-pill-item">Kotlin</span><span class="tech-pill-item">Flutter</span><span class="tech-pill-item">React Native</span></div></div>
+          <div class="tech-panel" id="tab-industrial"><div class="tech-pills-grid"><span class="tech-pill-item">Barcode Systems</span><span class="tech-pill-item">RF Terminals</span><span class="tech-pill-item">GPS / IoT</span><span class="tech-pill-item">AI / Automation</span><span class="tech-pill-item">Label Printing</span><span class="tech-pill-item">Weighing Integration</span></div></div>
+          <div class="tech-panel" id="tab-database"><div class="tech-pills-grid"><span class="tech-pill-item">SQL Server</span><span class="tech-pill-item">MySQL</span><span class="tech-pill-item">PostgreSQL</span><span class="tech-pill-item">MongoDB</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section section-dark">
+      <div class="container-main">
+        <div class="section-header">
+          <div class="section-label">Project Highlights</div>
+          <h2 class="section-title font-head">Work That <span class="gradient-text">Speaks</span></h2>
+          <p class="section-desc">Delivering measurable impact across manufacturing sectors.</p>
+        </div>
+        <div class="portfolio-grid">
+          <div class="card-surface portfolio-card is-wide"><div class="portfolio-body"><span class="p-tag">Manufacturing</span><h3>Cots &amp; Aprons Parts Traceability System</h3><p>A flagship implementation featuring end-to-end traceability from raw materials to final dispatch. Includes an Android-driven workflow for operators and a real-time supervisor dashboard for quality approvals and production scheduling.</p><div class="p-tech"><span>Android</span><span>Traceability</span><span>Live Monitor</span></div></div><div class="portfolio-visual">◈</div></div>
+          <div class="card-surface portfolio-card"><div class="portfolio-body"><span class="p-tag">Operations</span><h3>Auto Weighing &amp; Printing</h3><p>Directly integrated with weighing scales to eliminate shortage and wrong supply. It significantly improves dispatch accuracy and reduces manual errors.</p><div class="p-tech"><span>Scales</span><span>ERP</span></div></div><div class="portfolio-visual">⚖</div></div>
+          <div class="card-surface portfolio-card"><div class="portfolio-body"><span class="p-tag">Stores</span><h3>Right Part Right Location</h3><p>A warehouse management enhancement that uses ERP integration and image display to ensure 100% inventory accuracy and location tracking.</p><div class="p-tech"><span>WMS</span><span>ERP</span></div></div><div class="portfolio-visual">📦</div></div>
+          <div class="card-surface portfolio-card"><div class="portfolio-body"><span class="p-tag">Healthcare</span><h3>Ambulance Management</h3><p>Real-time scheduling and fleet coordination deployed for healthcare operations in Singapore.</p><div class="p-tech"><span>Scheduling</span><span>Real-time</span></div></div><div class="portfolio-visual">♥</div></div>
+          <div class="card-surface portfolio-card"><div class="portfolio-body"><span class="p-tag">Supply Chain</span><h3>Vehicle Monitoring System</h3><p>IoT and GPS tracking for supply chain visibility and fleet management.</p><div class="p-tech"><span>IoT</span><span>GPS</span></div></div><div class="portfolio-visual">🚚</div></div>
+          <div class="card-surface portfolio-card"><div class="portfolio-body"><span class="p-tag">Logistics</span><h3>Online GRN System</h3><p>Web-based goods receipt note system with ERP synchronization for logistics and finance teams.</p><div class="p-tech"><span>Web</span><span>ERP Sync</span></div></div><div class="portfolio-visual">📄</div></div>
+        </div>
+        <div class="card-surface projects-table-wrap">
+          <h3 class="font-head">Successfully Implemented Projects</h3>
+          <table class="projects-table">
+            <thead><tr><th>Project Solution</th><th>Target Domain</th><th>Key Technology</th></tr></thead>
+            <tbody>
+              <tr><td>Online GRN System</td><td>Logistics &amp; Finance</td><td>Web-based ERP Sync</td></tr>
+              <tr><td>Vehicle Monitoring System</td><td>Supply Chain</td><td>IoT &amp; GPS Tracking</td></tr>
+              <tr><td>Ambulance Management</td><td>Healthcare (Singapore)</td><td>Real-time Scheduling</td></tr>
+              <tr><td>Traceability System</td><td>Manufacturing</td><td>Live Monitoring</td></tr>
+              <tr><td>Right Part Right Location</td><td>Stores</td><td>Inventory accuracy</td></tr>
+              <tr><td>Barcode without PC</td><td>Shop Floor</td><td>Direct Printer Logic</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="section-cta"><a href="contact.html" class="btn-primary">Discuss Your Project</a></div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="section section-alt">
+      <div class="container-main">
+        <div class="section-header">
+          <div class="section-label">Team Strength</div>
+          <h2 class="section-title font-head">Experts in <span class="gradient-text">Automation &amp; ERP</span></h2>
+        </div>
+        <div class="feature-grid">
+          <div class="card-surface feature-card"><p>10+ Experienced Developers &amp; Engineers</p></div>
+          <div class="card-surface feature-card"><p>Experts in Automation, ERP &amp; Barcode Solutions</p></div>
+          <div class="card-surface feature-card"><p>Dedicated Support &amp; Implementation Team</p></div>
+          <div class="card-surface feature-card"><p>Strong Industrial Domain Knowledge</p></div>
+          <div class="card-surface feature-card"><p>Skilled in Web, Mobile &amp; Enterprise Applications</p></div>
+          <div class="card-surface feature-card"><p>Focused on Innovation, Quality &amp; Timely Delivery</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section id="why" class="section section-dark">
+      <div class="container-main">
+        <div class="section-header">
+          <div class="section-label">Why Headers Software?</div>
+          <h2 class="section-title font-head"><span class="gradient-text-magenta">100% Accuracy</span> Focus — Performance at Scale</h2>
+          <p class="section-desc">Intelligent industrial automation and manufacturing software tailored to optimize your operations.</p>
+        </div>
+        <div class="why-grid">
+          <div class="card-surface why-card is-stat"><div class="why-stat-num gradient-text-magenta">100%</div><p>Accuracy focus across traceability, inventory, and production workflows</p></div>
+          <div class="card-surface why-card"><p>Delivering intelligent industrial automation and manufacturing software solutions tailored to optimize business operations and production workflows.</p></div>
+          <div class="card-surface why-card"><p>Providing customized end-to-end solutions including software development, hardware integration, ERP connectivity, and technical support.</p></div>
+          <div class="card-surface why-card"><p>Enabling real-time monitoring of production, quality, and inventory through advanced dashboards and automated tracking systems.</p></div>
+          <div class="card-surface why-card"><p>Helping industries reduce manual effort, operational errors, and delays by implementing smart automation and process-driven technologies.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INDUSTRIES -->
+    <section id="industries" class="section section-alt">
+      <div class="container-main">
+        <div class="section-header">
+          <div class="section-label">Industry Expertise</div>
+          <h2 class="section-title font-head">Sectors We <span class="gradient-text">Serve</span></h2>
+          <p class="section-desc">Deep domain knowledge across manufacturing and industrial verticals.</p>
+        </div>
+        <div class="industries-grid">
+          <span class="card-surface industry-pill">Manufacturing</span>
+          <span class="card-surface industry-pill">Logistics &amp; Distribution</span>
+          <span class="card-surface industry-pill">Healthcare</span>
+          <span class="card-surface industry-pill">Supply Chain</span>
+          <span class="card-surface industry-pill">Retail &amp; Stores</span>
+          <span class="card-surface industry-pill">Industrial IoT</span>
+          <span class="card-surface industry-pill">Finance &amp; GRN</span>
+          <span class="card-surface industry-pill">Tier 2 &amp; Tier 3 Enterprises</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section id="clients" class="section section-dark">
+      <div class="container-main">
+        <div class="section-header">
+          <div class="section-label">Social Proof</div>
+          <h2 class="section-title font-head">Our <span class="gradient-text">Global Clientele</span></h2>
+          <p class="section-desc">Trusted by leading manufacturing and precision engineering companies.</p>
+        </div>
+        <p class="clients-label">Trusted by industry leaders</p>
+        <div class="clients-grid">
+          <span class="card-surface client-chip">Moldwell Products India Private Limited</span>
+          <span class="card-surface client-chip">Bagavathi Precision Products</span>
+          <span class="card-surface client-chip">Acme Fasteners Pvt Ltd</span>
+          <span class="card-surface client-chip">Zenith Mould &amp; Tool (P) Ltd</span>
+          <span class="card-surface client-chip">Precicraft Components India Private Limited</span>
+          <span class="card-surface client-chip">Harini Fibres</span>
+          <span class="card-surface client-chip">Tier 2 and Tier 3 Companies</span>
+        </div>
+        <div class="clients-logo-mark">
+          <img src="assets/logo-icon.png" alt="Headers Software icon" width="64" height="64" />
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html"><img src="assets/logo-light.png" alt="Headers Software Solutions" class="logo-img" width="180" height="38" /></a>
+          <p>Bridging the gap between code and industrial excellence. Headers Software Solutions Pvt Ltd | Chennai, India | www.headerssoftware.com</p>
+        </div>
+        <div class="footer-col"><h4 class="font-head">Company</h4><ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#clients">Clients</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4 class="font-head">Services</h4><ul><li><a href="#services">Custom Software</a></li><li><a href="#services">Mobile Apps</a></li><li><a href="#services">Industrial IoT</a></li><li><a href="#services">Traceability</a></li><li><a href="#services">ERP Integration</a></li></ul></div>
+        <div class="footer-col"><h4 class="font-head">Contact</h4><ul><li><a href="mailto:headerssoftware@gmail.com">headerssoftware@gmail.com</a></li><li><a href="tel:+919840497248">+91 98404 97248</a></li><li><a href="tel:+918778146056">+91 87781 46056</a></li><li>No 396, 2nd Floor, TVS Avenue 35th Street, Anna Nagar West Extn, Chennai - 600101</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Headers Software Solutions Pvt Ltd. All rights reserved.</p>
+        <a href="contact.html">Privacy &amp; Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919840497248?text=Hello%20Headers%20Software%20team" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">WA</a>
+  <button type="button" class="back-to-top btn-magenta" hidden aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
