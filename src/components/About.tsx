@@ -11,23 +11,23 @@ const icons: Record<string, ElementType> = {
   accuracy: Target,
 };
 
-const highlights = [
-  {
-    icon: Cpu,
-    title: "AI & Automation",
-    text: "Integrating intelligent automation and ERP into every layer of your operations",
-  },
-  {
-    icon: ShieldCheck,
-    title: "100% Accuracy Focus",
-    text: "Performance at scale with rigorous quality and timely delivery",
-  },
-  {
-    icon: Wrench,
-    title: hardwareSynergy.title,
-    text: hardwareSynergy.intro,
-  },
-];
+// const highlights = [
+//   {
+//     icon: Cpu,
+//     title: "AI & Automation",
+//     text: "Integrating intelligent automation and ERP into every layer of your operations",
+//   },
+//   {
+//     icon: ShieldCheck,
+//     title: "100% Accuracy Focus",
+//     text: "Performance at scale with rigorous quality and timely delivery",
+//   },
+//   {
+//     icon: Wrench,
+//     title: hardwareSynergy.title,
+//     text: hardwareSynergy.intro,
+//   },
+// ];
 
 function AnimatedStat({
   target,
@@ -121,19 +121,7 @@ export default function About() {
                 ))}
               </ul>
             </div>
-            <div className="highlight-list">
-              {highlights.map(({ icon: Icon, title, text }) => (
-                <div key={title} className="highlight-item">
-                  <div className="highlight-icon">
-                    <Icon size={20} />
-                  </div>
-                  <div>
-                    <strong>{title}</strong>
-                    <p>{text}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
+           
           </div>
         </div>
       </div>

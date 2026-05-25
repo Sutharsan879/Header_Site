@@ -5,6 +5,7 @@ export const company = {
   email: "headerssoftware@gmail.com",
   phones: ["+91 98404 97248", "+91 87781 46056"],
   website: "www.headerssoftware.com",
+  linkedin: "https://www.linkedin.com/company/headers-software-solutions-pvt-ltd/",
   address:
     "No 396, 2nd Floor, TVS Avenue 35th Street, Anna Nagar West Extn, Chennai - 600101",
   whatsapp: "919840497248",
@@ -17,10 +18,10 @@ export const heroSlides = [
     line3: "Custom",
     highlight: "Software & ERP",
     description:
-      "Based in Chennai, we deliver tailored application development for Windows, macOS, and web platforms — with seamless ERP connectivity and technology-driven transformation for global industries.",
+      "We bridge the gap between technology and industrial operations through powerful custom software and ERP solutions. We help manufacturers and businesses streamline production, automate workflows, improve visibility, and enhance operational efficiency with scalable, industry-focused digital solutions.",
     primaryCta: { label: "Explore Services", href: "#services" },
     secondaryCta: { label: "Get a Quote", href: "/contact" },
-    tech: [".NET", "React", "ERP", "Android", "IoT"],
+    tech: [".NET", "React", "ERP", "IoT"],
     panel: {
       title: "ERP Integration — Live",
       metrics: [
@@ -61,9 +62,9 @@ export const heroSlides = [
     panel: {
       title: "Production Monitor — Live",
       metrics: [
-        { label: "Traceability", value: "96%", width: 96, variant: "cyan" as const },
-        { label: "Automation", value: "88%", width: 88, variant: "magenta" as const },
-        { label: "Error Reduction", value: "74%", width: 74, variant: "cyan" as const },
+        { label: "Traceability", value: "100%", width: 100, variant: "cyan" as const },
+        { label: "Ensuring FIFO-based pickup", value: "100%", width: 100, variant: "magenta" as const },
+        { label: "Smarter Decision-Making", value: "100%", width: 100, variant: "cyan" as const },
       ],
     },
   },
@@ -72,7 +73,7 @@ export const heroSlides = [
 export const stats = [
   { icon: "users", target: 10, suffix: "+", label: "Developers & Engineers" },
   { icon: "projects", target: 50, suffix: "+", label: "Projects Delivered" },
-  { icon: "clients", target: 15, suffix: "+", label: "Global Clients" },
+  { icon: "clients", target: 3, suffix: "+", label: "Global Clients" },
   { icon: "accuracy", target: 100, suffix: "%", label: "Accuracy Focus", featured: true },
 ];
 
@@ -178,7 +179,6 @@ export const portfolio = [
     description:
       "A flagship implementation featuring end-to-end traceability from raw materials to final dispatch. Includes an Android-driven workflow for operators and a real-time supervisor dashboard for quality approvals and production scheduling.",
     tech: ["Android", "Traceability", "Live Monitor"],
-    wide: true,
     icon: "network",
   },
   {
@@ -220,15 +220,30 @@ export const portfolio = [
     tech: ["Web", "ERP Sync"],
     icon: "receipt",
   },
-];
-
-export const projectsTable = [
-  { solution: "Online GRN System", domain: "Logistics & Finance", tech: "Web-based ERP Sync" },
-  { solution: "Vehicle Monitoring System", domain: "Supply Chain", tech: "IoT & GPS Tracking" },
-  { solution: "Ambulance Management", domain: "Healthcare (Singapore)", tech: "Real-time Scheduling" },
-  { solution: "Traceability System", domain: "Manufacturing", tech: "Live Monitoring" },
-  { solution: "Right Part Right Location", domain: "Stores", tech: "Inventory accuracy" },
-  { solution: "Barcode without PC", domain: "Shop Floor", tech: "Direct Printer Logic" },
+  {
+    tag: "Shop Floor",
+    title: "Barcode without PC",
+    description:
+      "Direct printer logic solution for fast barcode generation on the shop floor without depending on a workstation.",
+    tech: ["Barcode", "Printer Logic", "RF"],
+    icon: "receipt",
+  },
+  {
+    tag: "Operations",
+    title: "ERP-Connected Mobile Workflow",
+    description:
+      "Mobile-first production workflow with ERP connectivity for operator updates, approvals, and real-time task visibility.",
+    tech: ["Android", "ERP", "Workflow"],
+    icon: "network",
+  },
+  {
+    tag: "Quality",
+    title: "Production Quality Approval Dashboard",
+    description:
+      "Supervisor dashboard for live production review, quality approvals, and faster decision-making across manufacturing lines.",
+    tech: ["Dashboard", "Quality", "Live Monitor"],
+    icon: "gauge",
+  },
 ];
 
 export const teamStrength = [
@@ -266,4 +281,37 @@ export const clients = [
   "Precicraft Components India Private Limited",
   "Harini Fibres",
   "Tier 2 and Tier 3 Companies",
+];
+
+export const featuredClients = [
+  {
+    name: "Lakshmi Machine Works",
+    shortName: "LMW",
+    logo: "/assets/clients/image19.png",
+  },
+  {
+    name: "WABCO",
+    shortName: "Commercial Vehicle Systems",
+    logo: "/assets/clients/image20.png",
+  },
+  {
+    name: "Brakes India Private Limited",
+    shortName: "Tier 1 Manufacturing Partner",
+    logo: "/assets/clients/image21.jpeg",
+  },
+  {
+    name: "Lakshmi Electrical Control Systems Ltd",
+    shortName: "LECS",
+    logo: "/assets/clients/image22.jpeg",
+  },
+  {
+    name: "Royal Ambulance",
+    shortName: "Healthcare Operations",
+    logo: "/assets/clients/image23.png",
+  },
+  {
+    name: "Adwaith Lakshmi",
+    shortName: "Industrial Engineering",
+    logo: "/assets/clients/image24.jpeg",
+  },
 ];

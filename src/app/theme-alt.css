@@ -21,9 +21,9 @@
   --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-head: "Times New Roman", Times, Georgia, "DejaVu Serif", serif;
 
-  --bg: #f6f8fc;
-  --bg-off: #eef2f8;
-  --bg-section: #eef2f8;
+  --bg: #fbfcff;
+  --bg-off: #f6f9fe;
+  --bg-section: #f7faff;
   --bg-card: #ffffff;
   --bg-input: #ffffff;
   --bg-elevated: #ffffff;
@@ -35,17 +35,17 @@
   --border: rgba(15, 23, 42, 0.1);
   --border-strong: rgba(199, 51, 136, 0.3);
 
-  --grad-hero: linear-gradient(155deg, #f8fafc 0%, #eef4fb 50%, #f6f8fc 100%);
-  --shadow-card: 0 8px 30px rgba(15, 23, 42, 0.08);
-  --shadow-soft: 0 4px 14px rgba(15, 23, 42, 0.06);
+  --grad-hero: linear-gradient(155deg, #ffffff 0%, #f7fbff 52%, #fbfcff 100%);
+  --shadow-card: 0 12px 34px rgba(15, 23, 42, 0.08);
+  --shadow-soft: 0 6px 18px rgba(15, 23, 42, 0.06);
 
-  --header-bg: rgba(255, 255, 255, 0.9);
-  --header-bg-scrolled: rgba(255, 255, 255, 0.98);
-  --section-dark-bg: #e8edf5;
-  --footer-bg: #eef2f8;
+  --header-bg: rgba(255, 255, 255, 0.94);
+  --header-bg-scrolled: rgba(255, 255, 255, 0.99);
+  --section-dark-bg: #f3f8ff;
+  --footer-bg: #f7faff;
   --mobile-nav-bg: #ffffff;
-  --body-accent: rgba(41, 171, 226, 0.06);
-  --hero-accent: rgba(199, 51, 136, 0.06);
+  --body-accent: rgba(41, 171, 226, 0.05);
+  --hero-accent: rgba(199, 51, 136, 0.05);
 }
 
 html {
@@ -101,7 +101,7 @@ h1, h2, h3, h4,
 }
 
 .section-alt {
-  background: var(--bg-section);
+  background: linear-gradient(180deg, #fbfdff 0%, var(--bg-section) 100%);
   border: none;
 }
 
@@ -110,7 +110,7 @@ h1, h2, h3, h4,
 }
 
 .section-dark {
-  background: var(--section-dark-bg);
+  background: linear-gradient(180deg, #f9fbff 0%, var(--section-dark-bg) 100%);
 }
 
 .section-dark::after {
@@ -173,7 +173,7 @@ h1, h2, h3, h4,
 /* ── Cards ── */
 .card-surface {
   background: var(--bg-card);
-  border: 1px solid var(--border);
+  border: 1px solid rgba(41, 171, 226, 0.12);
   border-radius: var(--radius-md);
   backdrop-filter: none;
   box-shadow: var(--shadow-soft);
@@ -325,16 +325,26 @@ h1, h2, h3, h4,
 }
 
 /* ── Portfolio / stats ── */
+.about-stats-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  border-color: rgba(41, 171, 226, 0.16);
+  box-shadow: var(--shadow-card);
+}
+
 .portfolio-visual {
   background: linear-gradient(180deg, rgba(41, 171, 226, 0.06), transparent);
 }
 
 .stat-item {
+  background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+  border: 1px solid rgba(41, 171, 226, 0.12);
   backdrop-filter: none;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
 }
 
 .stat-item.is-featured {
-  border-color: rgba(199, 51, 136, 0.35);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(234, 246, 255, 0.95));
+  border-color: rgba(199, 51, 136, 0.24);
   box-shadow: var(--shadow-soft);
 }
 

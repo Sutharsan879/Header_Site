@@ -9,9 +9,9 @@ export default function Team() {
       <div className="container-main">
         <div className="section-header">
           <div className="section-label">Team Strength</div>
-          <h2 className="section-title font-head">
+          {/* <h2 className="section-title font-head">
             Experts in <span className="gradient-text">Automation & ERP</span>
-          </h2>
+          </h2> */}
         </div>
         <div className="feature-grid">
           {teamStrength.map((item, i) => {

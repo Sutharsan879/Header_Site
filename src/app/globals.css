@@ -434,6 +434,17 @@ h1, h2, h3, h4 {
   margin-right: 0;
 }
 
+.hero-grid-layout > *,
+.about-grid > *,
+.contact-layout > *,
+.services-grid > *,
+.portfolio-grid > *,
+.feature-grid > *,
+.why-grid > *,
+.footer-grid > * {
+  min-width: 0;
+}
+
 .about-text p {
   color: var(--text-muted);
   margin-bottom: 1rem;
@@ -644,9 +655,15 @@ h1, h2, h3, h4 {
 .metric-row-header {
   display: flex;
   justify-content: space-between;
+  gap: 0.75rem;
+  align-items: flex-start;
   font-size: 0.8rem;
   color: var(--text-muted);
   margin-bottom: 0.35rem;
+}
+
+.metric-row-header span {
+  overflow-wrap: anywhere;
 }
 
 .metric-row-header .online {
@@ -899,6 +916,7 @@ h1, h2, h3, h4 {
 .service-card h3 {
   font-size: 1.1rem;
   margin-bottom: 0.5rem;
+  overflow-wrap: anywhere;
 }
 
 .service-card p {
@@ -907,6 +925,7 @@ h1, h2, h3, h4 {
   flex: 1;
   margin-bottom: 1rem;
   line-height: 1.6;
+  overflow-wrap: anywhere;
 }
 
 .service-tags {
@@ -923,6 +942,7 @@ h1, h2, h3, h4 {
   background: rgba(41, 171, 226, 0.1);
   color: var(--cyan);
   border: 1px solid var(--border);
+  overflow-wrap: anywhere;
 }
 
 .service-link {
@@ -957,6 +977,7 @@ h1, h2, h3, h4 {
   color: var(--text-muted);
   cursor: pointer;
   transition: var(--transition);
+  white-space: nowrap;
 }
 
 .tab-btn:hover {
@@ -985,6 +1006,7 @@ h1, h2, h3, h4 {
   border: 1px solid var(--border);
   color: var(--text-muted);
   transition: var(--transition);
+  overflow-wrap: anywhere;
 }
 
 .tech-pill-item:hover {
@@ -997,6 +1019,8 @@ h1, h2, h3, h4 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.125rem;
+  align-items: stretch;
+  grid-auto-flow: dense;
   margin-bottom: 3rem;
 }
 
@@ -1004,6 +1028,7 @@ h1, h2, h3, h4 {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  height: 100%;
 }
 
 .portfolio-card.is-wide {
@@ -1013,6 +1038,8 @@ h1, h2, h3, h4 {
 .portfolio-body {
   padding: 1.5rem;
   flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .p-tag {
@@ -1028,6 +1055,7 @@ h1, h2, h3, h4 {
 .portfolio-body h3 {
   font-size: 1.2rem;
   margin: 0.75rem 0 0.5rem;
+  overflow-wrap: anywhere;
 }
 
 .portfolio-body p {
@@ -1035,12 +1063,15 @@ h1, h2, h3, h4 {
   color: var(--text-muted);
   line-height: 1.6;
   margin-bottom: 1rem;
+  flex: 1;
+  overflow-wrap: anywhere;
 }
 
 .p-tech {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
+  margin-top: auto;
 }
 
 .p-tech span {
@@ -1049,6 +1080,7 @@ h1, h2, h3, h4 {
   border: 1px solid var(--border);
   border-radius: 4px;
   color: var(--text-muted);
+  overflow-wrap: anywhere;
 }
 
 .portfolio-visual {
@@ -1060,6 +1092,7 @@ h1, h2, h3, h4 {
   justify-content: center;
   color: var(--magenta);
   opacity: 0.45;
+  flex-shrink: 0;
 }
 
 .projects-table-wrap {
@@ -1121,6 +1154,7 @@ h1, h2, h3, h4 {
   font-size: 0.88rem;
   color: var(--text-muted);
   line-height: 1.55;
+  overflow-wrap: anywhere;
 }
 
 .feature-card .feature-icon {
@@ -1155,6 +1189,7 @@ h1, h2, h3, h4 {
   font-size: 0.88rem;
   color: var(--text-muted);
   line-height: 1.6;
+  overflow-wrap: anywhere;
 }
 
 .industries-grid {
@@ -1171,6 +1206,7 @@ h1, h2, h3, h4 {
   padding: 0.65rem 1.1rem;
   font-size: 0.88rem;
   border-radius: var(--radius-full);
+  min-width: 0;
 }
 
 .industry-pill svg {
@@ -1191,6 +1227,75 @@ h1, h2, h3, h4 {
   margin-bottom: 1.5rem;
 }
 
+.clients-label-secondary {
+  margin-top: 2.25rem;
+}
+
+.client-logos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.client-logo-card {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  text-align: left;
+}
+
+.client-logo-panel {
+  padding: 1.25rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(247, 251, 255, 0.96));
+  border-bottom: 1px solid rgba(41, 171, 226, 0.12);
+}
+
+.client-logo-wrap {
+  width: 100%;
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.client-logo-img {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 220px);
+  max-height: 88px;
+  object-fit: contain;
+}
+
+.client-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.client-info-panel {
+  padding: 1rem 1.1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: flex-start;
+}
+
+.client-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.client-subtitle {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
 .clients-grid {
   display: flex;
   flex-wrap: wrap;
@@ -1205,6 +1310,7 @@ h1, h2, h3, h4 {
   color: var(--text-muted);
   max-width: 280px;
   border-radius: var(--radius-sm);
+  overflow-wrap: anywhere;
 }
 
 .clients-logo-mark {
@@ -1228,11 +1334,53 @@ h1, h2, h3, h4 {
   margin-bottom: 3rem;
 }
 
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
 .footer-brand p {
   font-size: 0.88rem;
   color: var(--text-muted);
   line-height: 1.7;
-  margin-top: 1rem;
+  margin: 0;
+  max-width: 28rem;
+  overflow-wrap: anywhere;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0;
+}
+
+.social-links a {
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 auto;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: var(--transition);
+}
+
+.social-links a:hover {
+  color: #ffffff;
+  border-color: rgba(199, 51, 136, 0.45);
+  background: linear-gradient(135deg, rgba(41, 170, 225, 0.22), rgba(199, 51, 136, 0.22));
+  transform: translateY(-1px);
+}
+
+.social-links svg {
+  display: block;
 }
 
 .footer-col h4 {
@@ -1254,6 +1402,28 @@ h1, h2, h3, h4 {
 
 .footer-col a:hover {
   color: var(--magenta);
+}
+
+.footer-contact-list {
+  gap: 0.85rem;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.footer-contact-item svg {
+  flex: 0 0 auto;
+  margin-top: 0.15rem;
+  color: var(--cyan);
+}
+
+.footer-contact-item span {
+  flex: 1;
 }
 
 .footer-bottom {
@@ -1306,22 +1476,30 @@ h1, h2, h3, h4 {
   align-items: start;
 }
 
-.contact-info a {
+.contact-info {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 1rem;
-  color: var(--text-muted);
-  margin-bottom: 1.25rem;
-  transition: var(--transition);
 }
 
-.contact-info a:hover {
+.contact-info-item {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  align-items: start;
+  column-gap: 0.95rem;
+  color: var(--text-muted);
+  transition: var(--transition);
+  width: 100%;
+}
+
+.contact-info a.contact-info-item:hover {
   color: var(--cyan);
 }
 
 .contact-info-icon {
-  width: 2.75rem;
-  height: 2.75rem;
+  width: 2.5rem;
+  height: 2.5rem;
   border-radius: var(--radius-sm);
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -1330,6 +1508,13 @@ h1, h2, h3, h4 {
   justify-content: center;
   color: var(--magenta);
   flex-shrink: 0;
+}
+
+.contact-info-item span:last-child {
+  min-width: 0;
+  line-height: 1.7;
+  padding-top: 0.22rem;
+  overflow-wrap: anywhere;
 }
 
 .contact-form-card {
@@ -1480,6 +1665,16 @@ h1, h2, h3, h4 {
 
 /* Tablet portrait — mobile menu */
 @media (max-width: 900px) {
+  .site-header .nav-inner {
+    gap: 0.75rem;
+  }
+
+  .logo-link {
+    padding-right: 0;
+    margin-right: 0;
+    border-right: none;
+  }
+
   .nav-desktop {
     display: none !important;
   }
@@ -1600,6 +1795,10 @@ h1, h2, h3, h4 {
     grid-template-columns: 1fr;
   }
 
+  .contact-layout {
+    gap: 2rem;
+  }
+
   .about-grid {
     gap: 2rem;
   }
@@ -1673,12 +1872,17 @@ h1, h2, h3, h4 {
     margin: 0;
     max-width: 100%;
     width: 100%;
+    padding: 1.125rem;
   }
 
   .hero-desc {
     font-size: 0.95rem;
     max-width: 100%;
     margin-bottom: 1.5rem;
+  }
+
+  .metric-row-header {
+    font-size: 0.78rem;
   }
 
   .hero-actions {
@@ -1743,6 +1947,24 @@ h1, h2, h3, h4 {
     padding: 1.25rem;
   }
 
+  .portfolio-body,
+  .why-card,
+  .contact-form-card {
+    padding: 1.25rem;
+  }
+
+  .portfolio-body h3,
+  .service-card h3 {
+    font-size: 1.05rem;
+  }
+
+  .portfolio-body p,
+  .service-card p,
+  .why-card p,
+  .feature-card p {
+    font-size: 0.84rem;
+  }
+
   .highlight-item {
     gap: 0.75rem;
   }
@@ -1788,6 +2010,10 @@ h1, h2, h3, h4 {
   /* Industries & clients */
   .industries-grid {
     gap: 0.5rem;
+  }
+
+  .client-logos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .industry-pill {
@@ -1848,6 +2074,33 @@ h1, h2, h3, h4 {
     padding: 1.25rem;
   }
 
+  .contact-form-header {
+    align-items: flex-start;
+  }
+
+  .contact-info {
+    gap: 0.9rem;
+  }
+
+  .contact-info-item {
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+  }
+
+  .contact-info-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .footer-brand p {
+    max-width: 100%;
+  }
+
+  .social-links a {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
   /* Floating buttons — avoid overlap */
   .whatsapp-fab {
     bottom: 1.25rem;
@@ -1875,7 +2128,7 @@ h1, h2, h3, h4 {
 
 @media (max-width: 480px) {
   .container-main {
-    padding: 0 1rem;
+    padding: 0 0.95rem;
   }
 
   .section {
@@ -1903,6 +2156,11 @@ h1, h2, h3, h4 {
     grid-template-columns: 1fr;
   }
 
+  .metric-row-header {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
   .why-stat-num {
     font-size: 2.5rem;
   }
@@ -1924,6 +2182,80 @@ h1, h2, h3, h4 {
 
   .portfolio-visual {
     height: 5rem;
+  }
+
+  .client-logos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .client-logo-card {
+    padding: 0;
+  }
+
+  .client-logo-panel {
+    padding: 1rem;
+  }
+
+  .client-logo-wrap {
+    min-height: 72px;
+  }
+
+  .client-logo-img {
+    max-height: 72px;
+  }
+
+  .client-info-panel {
+    padding: 0.9rem 1rem 1rem;
+  }
+
+  .portfolio-body,
+  .about-card,
+  .why-card,
+  .contact-form-card,
+  .service-card {
+    padding: 1rem;
+  }
+
+  .service-card::before {
+    display: none;
+  }
+
+  .tab-btn {
+    font-size: 0.78rem;
+    padding: 0.45rem 0.8rem;
+  }
+
+  .tech-pill-item,
+  .p-tech span,
+  .service-tag {
+    font-size: 0.72rem;
+  }
+
+  .industry-pill {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.82rem;
+  }
+
+  .client-chip {
+    padding: 0.7rem 0.9rem;
+    max-width: 100%;
+  }
+
+  .contact-info {
+    gap: 0.8rem;
+  }
+
+  .contact-info-item span:last-child {
+    padding-top: 0.12rem;
+    font-size: 0.95rem;
+  }
+
+  .footer-brand {
+    gap: 0.75rem;
+  }
+
+  .footer-brand p {
+    font-size: 0.84rem;
   }
 
   .section-cta .btn-primary {

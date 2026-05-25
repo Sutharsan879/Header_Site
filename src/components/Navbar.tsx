@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { siteConfig } from "@/lib/metadata";
-import UiStylePicker from "@/components/UiStylePicker";
 
 const navLinks = [
   { href: "/#about", label: "About" },
@@ -77,9 +76,6 @@ export default function Navbar() {
           </button>
         </div>
         <div className="nav-mobile-links">
-          <div className="nav-mobile-ui-style">
-            <UiStylePicker />
-          </div>
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -138,7 +134,6 @@ export default function Navbar() {
           </nav>
 
           <div className="nav-actions">
-            <UiStylePicker compact />
             <button
               type="button"
               className={`hamburger ${open ? "is-active" : ""}`}

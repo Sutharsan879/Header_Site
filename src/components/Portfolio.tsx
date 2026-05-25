@@ -8,7 +8,7 @@ import {
   Receipt,
   LucideIcon,
 } from "lucide-react";
-import { portfolio, projectsTable } from "@/lib/site-data";
+import { portfolio } from "@/lib/site-data";
 
 const iconMap: Record<string, LucideIcon> = {
   network: Network,
@@ -37,10 +37,7 @@ export default function Portfolio() {
           {portfolio.map((project) => {
             const Icon = iconMap[project.icon] ?? Network;
             return (
-              <div
-                key={project.title}
-                className={`card-surface portfolio-card ${project.wide ? "is-wide" : ""}`}
-              >
+              <div key={project.title} className="card-surface portfolio-card">
                 <div className="portfolio-body">
                   <span className="p-tag">{project.tag}</span>
                   <h3>{project.title}</h3>
@@ -57,28 +54,6 @@ export default function Portfolio() {
               </div>
             );
           })}
-        </div>
-
-        <div className="card-surface projects-table-wrap">
-          <h3 className="font-head">Successfully Implemented Projects</h3>
-          <table className="projects-table">
-            <thead>
-              <tr>
-                <th>Project Solution</th>
-                <th>Target Domain</th>
-                <th>Key Technology</th>
-              </tr>
-            </thead>
-            <tbody>
-              {projectsTable.map((row) => (
-                <tr key={row.solution}>
-                  <td>{row.solution}</td>
-                  <td>{row.domain}</td>
-                  <td>{row.tech}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
         </div>
 
         <div className="section-cta">

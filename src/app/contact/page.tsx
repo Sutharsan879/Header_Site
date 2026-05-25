@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, MapPin, Phone, ArrowLeft } from "lucide-react";
+import { Mail, MapPin, Phone, ArrowLeft, Globe } from "lucide-react";
 import Navbar from "@/components/Navbar";
+import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { company } from "@/lib/site-data";
@@ -36,30 +37,42 @@ export default function ContactPage() {
                   systems, or hardware-software automation projects.
                 </p>
                 <div className="contact-info">
-                  <a href={`mailto:${company.email}`}>
+                  <a href={`mailto:${company.email}`} className="contact-info-item">
                     <span className="contact-info-icon">
                       <Mail size={20} />
                     </span>
-                    {company.email}
+                    <span>{company.email}</span>
                   </a>
                   {company.phones.map((phone) => (
-                    <a key={phone} href={`tel:${phone.replace(/\s/g, "")}`}>
+                    <a
+                      key={phone}
+                      href={`tel:${phone.replace(/\s/g, "")}`}
+                      className="contact-info-item"
+                    >
                       <span className="contact-info-icon">
                         <Phone size={20} />
                       </span>
-                      {phone}
+                      <span>{phone}</span>
                     </a>
                   ))}
-                  <div className="contact-info" style={{ display: "flex", alignItems: "flex-start" }}>
+                  <div className="contact-info-item">
                     <span className="contact-info-icon">
                       <MapPin size={20} />
                     </span>
-                    <span style={{ color: "var(--text-muted)" }}>{company.address}</span>
+                    <span>{company.address}</span>
                   </div>
+                  <a
+                    href={`https://${company.website}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="contact-info-item"
+                  >
+                    <span className="contact-info-icon">
+                      <Globe size={20} />
+                    </span>
+                    <span>{company.website}</span>
+                  </a>
                 </div>
-                <p style={{ marginTop: "2rem", fontSize: "0.88rem", color: "var(--text-muted)" }}>
-                  {company.website}
-                </p>
               </div>
 
               <div className="card-surface contact-form-card">
@@ -79,43 +92,7 @@ export default function ContactPage() {
                     </p>
                   </div>
                 </div>
-                <form action={`mailto:${company.email}`} method="post" encType="text/plain">
-                  <div className="form-group">
-                    <label htmlFor="name">Name</label>
-                    <input id="name" name="name" type="text" required className="form-input" />
-                  </div>
-                  <div className="form-group">
-                    <label htmlFor="email">Email</label>
-                    <input id="email" name="email" type="email" required className="form-input" />
-                  </div>
-                  <div className="form-group">
-                    <label htmlFor="phone">Phone</label>
-                    <input id="phone" name="phone" type="tel" className="form-input" />
-                  </div>
-                  <div className="form-group">
-                    <label htmlFor="message">Message</label>
-                    <textarea
-                      id="message"
-                      name="message"
-                      rows={5}
-                      required
-                      className="form-input"
-                    />
-                  </div>
-                  <button type="submit" className="btn-primary" style={{ width: "100%" }}>
-                    Send Message
-                  </button>
-                </form>
-                <p className="form-note">
-                  Or message us on{" "}
-                  <a
-                    href={`https://wa.me/${company.whatsapp}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    WhatsApp
-                  </a>
-                </p>
+                <ContactForm email={company.email} whatsapp={company.whatsapp} />
               </div>
             </div>
           </div>
