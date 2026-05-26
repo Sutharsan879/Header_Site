@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useState } from "react";
 import { ArrowLeft, ArrowRight, ArrowRight as ArrowIcon } from "lucide-react";
 import { heroSlides } from "@/lib/site-data";
 
@@ -40,11 +40,6 @@ export default function HeroCarousel() {
     (idx: number) => setCurrent((idx + total) % total),
     [total]
   );
-
-  useEffect(() => {
-    const timer = setInterval(() => goTo(current + 1), 6000);
-    return () => clearInterval(timer);
-  }, [current, goTo]);
 
   const slide = heroSlides[current];
 

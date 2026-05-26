@@ -1,39 +1,56 @@
 "use client";
 
-import type { FormEvent } from "react";
+import emailjs from "@emailjs/browser";
+import { useState, type FormEvent } from "react";
 
 type ContactFormProps = {
   email: string;
   whatsapp: string;
 };
 
-function buildMailtoHref(form: HTMLFormElement, email: string) {
-  const formData = new FormData(form);
-  const name = String(formData.get("name") ?? "").trim();
-  const senderEmail = String(formData.get("email") ?? "").trim();
-  const phone = String(formData.get("phone") ?? "").trim();
-  const message = String(formData.get("message") ?? "").trim();
-
-  const subject = `Website enquiry from ${name || "a visitor"}`;
-  const body = [
-    `Name: ${name}`,
-    `Email: ${senderEmail}`,
-    phone ? `Phone: ${phone}` : "",
-    "",
-    "Message:",
-    message,
-  ]
-    .filter(Boolean)
-    .join("\n");
-
-  return `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-}
-
 export default function ContactForm({ email, whatsapp }: ContactFormProps) {
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const [feedback, setFeedback] = useState("");
+
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const href = buildMailtoHref(event.currentTarget, email);
-    window.location.href = href;
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+    const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
+    const templateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
+    const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
+
+    setStatus("sending");
+    setFeedback("Sending your message...");
+
+    try {
+      if (!serviceId || !templateId || !publicKey) {
+        throw new Error("EmailJS is not configured yet. Please add the public EmailJS keys.");
+      }
+
+      await emailjs.send(
+        serviceId,
+        templateId,
+        {
+          from_name: String(formData.get("name") ?? "").trim(),
+          from_email: String(formData.get("email") ?? "").trim(),
+          phone: String(formData.get("phone") ?? "").trim(),
+          message: String(formData.get("message") ?? "").trim(),
+          to_email: email,
+          reply_to: String(formData.get("email") ?? "").trim(),
+        },
+        { publicKey }
+      );
+
+      form.reset();
+      setStatus("success");
+      setFeedback("Thanks. Your message has been sent successfully.");
+    } catch (error) {
+      setStatus("error");
+      setFeedback(
+        error instanceof Error ? error.message : "Unable to send your message right now."
+      );
+    }
   };
 
   return (
@@ -55,12 +72,26 @@ export default function ContactForm({ email, whatsapp }: ContactFormProps) {
           <label htmlFor="message">Message</label>
           <textarea id="message" name="message" rows={5} required className="form-input" />
         </div>
-        <button type="submit" className="btn-primary" style={{ width: "100%" }}>
-          Send Message
+        <button
+          type="submit"
+          className="btn-primary"
+          style={{ width: "100%" }}
+          disabled={status === "sending"}
+        >
+          {status === "sending" ? "Sending..." : "Send Message"}
         </button>
       </form>
+      {feedback ? (
+        <p
+          className={`form-status ${status === "success" ? "is-success" : ""} ${
+            status === "error" ? "is-error" : ""
+          }`}
+        >
+          {feedback}
+        </p>
+      ) : null}
       <p className="form-note">
-        Clicking Send Message opens an email draft to{" "}
+        Messages are sent directly via EmailJS to{" "}
         <a href={`mailto:${email}`}>{email}</a>. Or message us on{" "}
         <a href={`https://wa.me/${whatsapp}`} target="_blank" rel="noopener noreferrer">
           WhatsApp
