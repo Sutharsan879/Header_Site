@@ -32,6 +32,62 @@ function MetricBar({
   );
 }
 
+function HeroPanel({ slide }: { slide: (typeof heroSlides)[number] }) {
+  const panel = slide.panel;
+
+  return (
+    <div className="card-surface hero-panel">
+      <div className="hero-panel-header">
+        <span className="live-dot" />
+        {"title" in panel && panel.title}
+      </div>
+      <div className="hero-panel-body">
+        {"metrics" in panel &&
+          panel.metrics?.map((m) => <MetricBar key={m.label} {...m} />)}
+        {"logs" in panel &&
+          panel.logs?.map((log, i) => (
+            <div key={log} className="hero-log">
+              <time>09:{14 + i}</time>
+              {log}
+            </div>
+          ))}
+      </div>
+    </div>
+  );
+}
+
+function HeroCopy({ slide }: { slide: (typeof heroSlides)[number] }) {
+  return (
+    <div className="hero-copy-inner">
+      <h1 className="hero-title font-head">
+        <span className="line-muted">{slide.line1}</span>
+        <span className="line-accent gradient-text">{slide.line2}</span>
+        <span className="line-muted">
+          {slide.line3 ? `${slide.line3} ` : null}
+          <span className="highlight">{slide.highlight}</span>
+        </span>
+      </h1>
+      <p className="hero-desc">{slide.description}</p>
+      <div className="hero-actions">
+        <Link href={slide.primaryCta.href} className="btn-primary">
+          {slide.primaryCta.label}
+        </Link>
+        <Link href={slide.secondaryCta.href} className="btn-ghost">
+          {slide.secondaryCta.label}
+          <ArrowIcon size={18} />
+        </Link>
+      </div>
+      <div className="tech-pills">
+        {slide.tech.map((t) => (
+          <span key={t} className="tech-pill">
+            {t}
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function HeroCarousel() {
   const [current, setCurrent] = useState(0);
   const total = heroSlides.length;
@@ -41,8 +97,6 @@ export default function HeroCarousel() {
     [total]
   );
 
-  const slide = heroSlides[current];
-
   return (
     <section id="home" className="hero">
       <div className="hero-bg" />
@@ -51,59 +105,32 @@ export default function HeroCarousel() {
       <div className="hero-orb hero-orb-3" />
       <div className="hero-grid" />
 
-      <div className="container-main hero-content">
-        <div className="hero-grid-layout">
-          <div className="hero-animate" key={current}>
-            <h1 className="hero-title font-head">
-              <span className="line-muted">{slide.line1}</span>
-              <span className="line-accent gradient-text">{slide.line2}</span>
-              {slide.line3 ? (
-                <span className="line-muted">
-                  {slide.line3} <span className="highlight">{slide.highlight}</span>
-                </span>
-              ) : (
-                <span className="highlight">{slide.highlight}</span>
-              )}
-            </h1>
-            <p className="hero-desc">{slide.description}</p>
-            <div className="hero-actions">
-              <Link href={slide.primaryCta.href} className="btn-primary">
-                {slide.primaryCta.label}
-              </Link>
-              <Link href={slide.secondaryCta.href} className="btn-ghost">
-                {slide.secondaryCta.label}
-                <ArrowIcon size={18} />
-              </Link>
-            </div>
-            <div className="tech-pills">
-              {slide.tech.map((t) => (
-                <span key={t} className="tech-pill">
-                  {t}
-                </span>
+      <div className="hero-stage">
+        <div className="container-main hero-content">
+          <div className="hero-grid-layout">
+            <div className="hero-copy-col">
+              {heroSlides.map((slide, index) => (
+                <div
+                  key={slide.line2}
+                  className={`hero-slide-layer ${index === current ? "is-active" : ""}`}
+                  aria-hidden={index !== current}
+                >
+                  <HeroCopy slide={slide} />
+                </div>
               ))}
             </div>
-          </div>
 
-          <div className="card-surface hero-panel">
-            {"panel" in slide && slide.panel && (
-              <>
-                <div className="hero-panel-header">
-                  <span className="live-dot" />
-                  {"title" in slide.panel && slide.panel.title}
+            <div className="hero-panel-col">
+              {heroSlides.map((slide, index) => (
+                <div
+                  key={slide.line2}
+                  className={`hero-panel-layer ${index === current ? "is-active" : ""}`}
+                  aria-hidden={index !== current}
+                >
+                  <HeroPanel slide={slide} />
                 </div>
-                {"metrics" in slide.panel &&
-                  slide.panel.metrics?.map((m) => (
-                    <MetricBar key={m.label} {...m} />
-                  ))}
-                {"logs" in slide.panel &&
-                  slide.panel.logs?.map((log, i) => (
-                    <div key={log} className="hero-log">
-                      <time>09:{14 + i}</time>
-                      {log}
-                    </div>
-                  ))}
-              </>
-            )}
+              ))}
+            </div>
           </div>
         </div>
       </div>

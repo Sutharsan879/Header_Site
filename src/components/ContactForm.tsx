@@ -28,16 +28,20 @@ export default function ContactForm({ email, whatsapp }: ContactFormProps) {
         throw new Error("EmailJS is not configured yet. Please add the public EmailJS keys.");
       }
 
+      const name = String(formData.get("name") ?? "").trim();
+      const senderEmail = String(formData.get("email") ?? "").trim();
+      const phone = String(formData.get("phone") ?? "").trim();
+      const message = String(formData.get("message") ?? "").trim();
+
       await emailjs.send(
         serviceId,
         templateId,
         {
-          from_name: String(formData.get("name") ?? "").trim(),
-          from_email: String(formData.get("email") ?? "").trim(),
-          phone: String(formData.get("phone") ?? "").trim(),
-          message: String(formData.get("message") ?? "").trim(),
-          to_email: email,
-          reply_to: String(formData.get("email") ?? "").trim(),
+          name,
+          email: senderEmail,
+          phone: phone || "Not provided",
+          message,
+          reply_to: senderEmail,
         },
         { publicKey }
       );

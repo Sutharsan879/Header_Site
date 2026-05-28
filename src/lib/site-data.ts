@@ -18,7 +18,7 @@ export const heroSlides = [
     line3: "Custom",
     highlight: "Software & ERP",
     description:
-      "We bridge the gap between technology and industrial operations through powerful custom software and ERP solutions. We help manufacturers and businesses streamline production, automate workflows, improve visibility, and enhance operational efficiency with scalable, industry-focused digital solutions.",
+      "We bridge the gap between technology and industrial operations with custom software and ERP solutions that streamline production, automate workflows, and improve visibility for manufacturers.",
     primaryCta: { label: "Explore Services", href: "#services" },
     secondaryCta: { label: "Get a Quote", href: "/contact" },
     tech: [".NET", "React", "ERP", "IoT"],
